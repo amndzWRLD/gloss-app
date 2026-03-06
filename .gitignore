@@ -137,3 +137,43 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# iOS / Android (generado por Expo)
+ios/
+android/
+
+# EAS
+.eas/
+
+# Environment
+.env.local
+.env.production
+```
+
+Editalo directo en GitHub (lapicito ✏️) y commiteá: `chore: add expo-specific gitignore rules`
+
+---
+
+### 2️⃣ Crear la estructura de branches
+
+En GitHub, dentro de tu repo:
+- Entrá a la pestaña **"branches"** (o el selector que dice `main`)
+- Click **"View all branches" → "New branch"**
+- Creá: `dev` (desde `main`)
+
+Listo. La rama `feature/*` no se crea ahora — esas las creás cuando arrancás a trabajar en algo específico, por ejemplo:
+```
+feature/auth-screen
+feature/home-feed
+feature/detailer-profile
+```
+
+La regla de flujo es simple:
+```
+feature/* → dev → main
