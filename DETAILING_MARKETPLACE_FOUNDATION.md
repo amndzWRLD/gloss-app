@@ -5,7 +5,7 @@
 ## 1. NOMBRE & MARCA
 
 ### Nombre Comercial: **GLOSS**
-> Subtítulo de posicionamiento: *"Find your detailer."*
+> "Find your detailer."
 
 **¿Por qué GLOSS?**
 - Corto, memorable, pronunciable en español e inglés
